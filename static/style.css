@@ -1,0 +1,102 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #e0f2ff, #f0f9ff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: 3em auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 2.5em 3em;
+}
+
+h1 {
+    text-align: center;
+    color: #25629f;
+    margin-bottom: 1.5em;
+    font-size: 2rem;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 0.5em;
+    color: #444;
+}
+
+select {
+    padding: 0.6em;
+    border: 1px solid #b0c2d1;
+    border-radius: 6px;
+    font-size: 1em;
+    background: #f9fcff;
+    transition: all 0.2s ease-in-out;
+}
+
+select:focus {
+    border-color: #25629f;
+    outline: none;
+    box-shadow: 0 0 4px rgba(37, 98, 159, 0.4);
+}
+
+button[type="submit"] {
+    align-self: center;
+    padding: 0.8em 2.2em;
+    background: #25629f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background: #1e4e7c;
+}
+
+.result {
+    margin-top: 2.5em;
+    background: #f5faff;
+    border: 1px solid #d6e6f7;
+    border-radius: 10px;
+    padding: 1.5em 2em;
+}
+
+.result h2 {
+    color: #25629f;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-size: 1.4rem;
+}
+
+.result ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.result li {
+    padding: 0.4em 0;
+    border-bottom: 1px solid #e0ebf5;
+}
+
+.result li:last-child {
+    border-bottom: none;
+}

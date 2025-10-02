@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Destination Recommendation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+<div class="container">
+    <h1>🌍 Destination Recommendation System</h1>
+    
+    <form method="post" class="form-box">
+        <div class="form-group">
+            <label for="region">Region:</label>
+            <select id="region" name="region" required>
+                <option value="" disabled selected>Select region</option>
+                {% for r in regions %}
+                    <option value="{{ r }}">{{ r }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="category">Category:</label>
+            <select id="category" name="category" required>
+                <option value="" disabled selected>Select category</option>
+                {% for c in categories %}
+                    <option value="{{ c }}">{{ c }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="accessibility">Accessibility:</label>
+            <select id="accessibility" name="accessibility" required>
+                <option value="" disabled selected>Select accessibility</option>
+                {% for a in accessibilities %}
+                    <option value="{{ a }}">{{ a }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <button type="submit">🔍 Recommend</button>
+    </form>
+
+    {% if recommendation %}
+    <div class="result">
+        <h2>✨ Recommended Destination</h2>
+        <ul>
+            <li><strong>Name:</strong> {{ recommendation['Destination Name'] }}</li>
+            <li><strong>State:</strong> {{ recommendation['State'] }}</li>
+            <li><strong>Region:</strong> {{ recommendation['Region'] }}</li>
+            <li><strong>Category:</strong> {{ recommendation['Category'] }}</li>
+            <li><strong>Attraction:</strong> {{ recommendation['Popular Attraction'] }}</li>
+            <li><strong>Accessibility:</strong> {{ recommendation['Accessibility'] }}</li>
+            <li><strong>Nearest Airport:</strong> {{ recommendation['Nearest Airport'] }}</li>
+            <li><strong>Nearest Railway:</strong> {{ recommendation['Nearest Railway Station'] }}</li>
+        </ul>
+    </div>
+    {% endif %}
+</div>
+</body>
+</html>
